@@ -1,0 +1,63 @@
+---
+const navItems = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about/" },
+  { label: "RSS", href: "/rss.xml" },
+];
+---
+
+<header>
+  <nav>
+    <a class="site-title" href="/">Deck of Dwarf</a>
+    <ul>
+      {navItems.map(({ label, href }) => (
+        <li><a href={href}>{label}</a></li>
+      ))}
+    </ul>
+  </nav>
+</header>
+
+<style>
+  header {
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-surface);
+  }
+
+  nav {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .site-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text);
+  }
+
+  .site-title:hover {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  ul {
+    display: flex;
+    align-items: baseline;
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li a {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+
+  li a:hover {
+    color: var(--accent);
+  }
+</style>
