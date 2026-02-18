@@ -22,6 +22,7 @@
       # Linux-specific packages
       linuxPackages = with pkgs; [
         pnpm
+        vercel-pkg
       ];
 
       # # Linux LD_LIBRARY_PATH dependencies

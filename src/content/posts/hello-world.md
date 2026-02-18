@@ -1,34 +1,65 @@
 ---
-title: "Hello World"
-description: "First entry in the Deck of Dwarf devlog. Why this game exists and what to expect here."
+title: "Into the oubliette"
+description: "Post, first of its name"
 pubDate: 2026-02-13
 tags: ["meta"]
 ---
 
-This is the first entry in the **Deck of Dwarf** development log.
+First post.
 
 ## What is Deck of Dwarf?
 
-A game about dwarves and cards. More details coming soon.
+I thought it'd be fun to make a game.
 
-## What to expect here
+I've been working with software for ages, but never built a desktop game, so
+figured I'd start with a card game.
 
-This devlog will cover:
+Nice and simple.
 
-- Design decisions and trade-offs
-- Technical deep-dives
-- Art and audio progress
-- Playtesting notes
+Almost ... *too* simple.
 
-Posts will be infrequent but substantive. Subscribe via [RSS](/rss.xml) if that's your thing.
+So I thought: hey, you know what would be funny? A card game with the most
+_ludicrously overbuilt_ simulation mechanics a card game has ever seen. A card
+game where every system - even the most ancillary to its actual purpose as a
+game - is designed with a relentless, fanatical zeal for realism and
+verisimilitude.
 
-## Tech stack (this site)
+A simple card game. On the surface of a vast ocean of coherent, interlocking
+mechanisms which have absolutely no excuse for even _entering the imagination_
+of someone building a card game.
 
-Built with [Astro](https://astro.build). Static, fast, no JavaScript shipped to the client unless explicitly needed. Markdown content, dark theme, RSS feed.
+It's a good joke. A bit like the idea that this would be my retreat from a
+year beset on all sides by the agentic hype train: a loving paean to artisanal
+software craftsmanship, laid down with by hand with a steadily held magnet,
+and nothing to guide me but a strong sense of aesthetics and the terse Zig
+documentation.
 
-```typescript
-// the kind of thing you'll see here
-const posts = await getCollection("posts");
-```
+Well, that was nice, but it turns out I'm even more motivated by progress than
+contrarianism. So when I get into details here, it's as likely to be a
+meditation on my (successful) experiments adapting adversarial interview
+techniques from the Spanish Inquisition to Claude as anything recognisable
+to a principled traditionalist.
+
+A brief disclaimer: yes, I know our timeline is fucked. Big tech oligarchs are
+a scourge, and I too grieve for the death of software engineering as we know
+it. But I can also get 5-10x as much done by building a system to whip LLMs to
+write code as I could by writing it myself, so ... it is what it is.
+
+With that out of the way: strap in, it's going to be a ride. Subscribe via
+[RSS](/rss.xml) if that's your thing.
+
+## Tech
+
+- Zig 0.15.2
+- ZigFSM
+- SDL 3
+- Cue
+- Python
+- Claude Code: worker bees
+- ChatGPT: Chief Hierophants, keepers of the doctrine
+- Neovim, Zed, Ghostty, zsh + friends
+- NixOS / MacOS
+
+Site built with [Astro](https://astro.build).
 
 That's it for now. Back to work.
