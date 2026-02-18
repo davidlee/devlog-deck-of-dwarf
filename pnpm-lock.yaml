@@ -23,6 +23,9 @@ importers:
       '@astrojs/vercel':
         specifier: ^9.0.4
         version: 9.0.4(astro@5.17.2(@vercel/functions@2.2.13)(rollup@4.57.1)(typescript@5.9.3)(yaml@2.8.2))(rollup@4.57.1)
+      '@vercel/analytics':
+        specifier: ^1.6.1
+        version: 1.6.1
       astro:
         specifier: ^5.17.2
         version: 5.17.2(@vercel/functions@2.2.13)(rollup@4.57.1)(typescript@5.9.3)(yaml@2.8.2)
