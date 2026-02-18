@@ -36,9 +36,8 @@ documentation.
 
 Well, that was nice, but it turns out I'm even more motivated by progress than
 contrarianism. So when I get into details here, it's as likely to be a
-meditation on my (successful) experiments adapting adversarial interview
-techniques from the Spanish Inquisition to Claude as anything recognisable
-to a principled traditionalist.
+meditation on adapting adversarial interview techniques from the Spanish
+Inquisition to agents, as anything recognisable to a principled traditionalist.
 
 A brief disclaimer: yes, I know our timeline is fucked. Big tech oligarchs are
 a scourge, and I too grieve for the death of software engineering as we know
