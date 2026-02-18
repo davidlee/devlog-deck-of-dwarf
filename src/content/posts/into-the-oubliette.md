@@ -35,14 +35,15 @@ and nothing to guide me but a strong sense of aesthetics and the terse Zig
 documentation.
 
 Well, that was nice, but it turns out I'm even more motivated by progress than
-contrarianism. So when I get into details here, it's as likely to be a
-meditation on adapting adversarial interview techniques from the Spanish
-Inquisition to agents, as anything recognisable to a principled traditionalist.
+contrarianism. So when I get into details here, it's as likely to be an
+interesting pattern or game design challenge, or a meditation on adapting
+adversarial interview techniques from the Spanish Inquisition to keep Claude in
+check.
 
 A brief disclaimer: yes, I know our timeline is fucked. Big tech oligarchs are
 a scourge, and I too grieve for the death of software engineering as we know
-it. But I can also get 5-10x as much done by building a system to whip LLMs to
-write code as I could by writing it myself, so ... it is what it is.
+it. But if I can get 5-10x as much done by building a system to whip LLMs to
+write code than by writing it myself ... well, it is what it is.
 
 With that out of the way: strap in, it's going to be a ride. Subscribe via
 [RSS](/rss.xml) if that's your thing.
